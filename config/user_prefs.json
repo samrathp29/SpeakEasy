@@ -1,0 +1,19 @@
+{
+  "hotkey": "shift",
+  "asr_provider": "groq",
+  "asr_model": "whisper-large-v3-turbo",
+  "llm_provider": "gemini",
+  "llm_model": "gemini-2.5-flash",
+  "personal_dictionary": [
+    "speakeasy",
+    "kubernetes"
+  ],
+  "snippets": {
+    "calendar": "You can book time here: calendly.com/yourlink"
+  },
+  "style_preferences": {
+    "capitalization": "standard",
+    "prefer_dashes": true,
+    "emoji": false
+  }
+}
